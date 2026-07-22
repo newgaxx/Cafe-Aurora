@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aurora</title>
+    <link rel="stylesheet" href="stylle.css">
+</head>
+
+<body>
+    <header class="header">
+        <section>
+            <a href="#home" class="logo nav-item" data-section="home">
+                <img src="img/logo.png" alt="Logo Café Aurora">
+            </a>
+
+            <nav class="navbar">
+                <a href="#home" class="nav-item active" data-section="home">home</a>
+                <a href="#about" class="nav-item" data-section="about">sobre</a>
+                <a href="#menu" class="nav-item" data-section="menu">menu</a>
+                <a href="#review" class="nav-item" data-section="review">avaliações</a>
+                <a href="#addresses" class="nav-item" data-section="addresses">endereços</a>
+            </nav>
+
+            <div class="icons">
+                <img width="30" height="30" src="https://img.icons8.com/ios-filled/30/ffffff/search--v1.png"
+                    alt="Pesquisar">
+
+                <img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/ffffff/shopping-cart--v1.png"
+                    alt="Carrinho">
+            </div>
+        </section>
+    </header>
+
+    <main class="pages-container">
+
+        <!-- HOME -->
+        <section class="page active home-container" id="home">
+            <div class="home-content">
+
+                <h3 class="animate-item delay-1">
+                    venha conhecer o melhor café da região
+                </h3>
+
+                <p class="animate-item delay-2">
+                    Descubra sabores únicos preparados com grãos selecionados,
+                    doces artesanais e um ambiente feito para você viver
+                    experiências inesquecíveis.
+                </p>
+
+                <a href="#menu" class="btn nav-item animate-item delay-3" data-section="menu">
+                    ver menu
+                </a>
+
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section class="page about-container" id="about">
+
+            <h2 class="title animate-item delay-1">
+                sobre <span>nós</span>
+            </h2>
+
+            <div class="row">
+
+                <div class="about-content">
+
+                    <h3 class="animate-item delay-2">
+                        O que torna nosso café especial
+                    </h3>
+
+                    <p class="animate-item delay-3">
+                        Trabalhamos com grãos selecionados e preparo cuidadoso
+                        para oferecer aroma, qualidade e sabor em cada xícara.
+                    </p>
+
+                    <p class="animate-item delay-4">
+                        Nosso ambiente foi criado para transformar uma pausa comum
+                        em uma experiência aconchegante e inesquecível.
+                    </p>
+
+                    <a href="#menu" class="btn nav-item animate-item delay-5" data-section="menu">
+                        saiba mais
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- MENU -->
+        <section class="page menu-container" id="menu">
+
+            <h2 class="title animate-item delay-1">
+                nosso <span>menu</span>
+            </h2>
+
+            <div class="menu-grid">
+
+                <article class="menu-card animate-item delay-1">
+                    <img src="img/bolo-chocolate.png" alt="Bolo de chocolate">
+                </article>
+
+                <article class="menu-card animate-item delay-2">
+                    <img src="img/cappuccino.png" alt="Cappuccino">
+                </article>
+
+                <article class="menu-card animate-item delay-3">
+                    <img src="img/cheesecake.png" alt="Cheesecake">
+                </article>
+
+                <article class="menu-card animate-item delay-4">
+                    <img src="img/croissant.png" alt="Croissant">
+                </article>
+
+                <article class="menu-card animate-item delay-5">
+                    <img src="img/exprexo.png" alt="Espresso">
+                </article>
+
+            </div>
+        </section>
+
+        <!-- AVALIAÇÕES -->
+        <section class="page review-container" id="review">
+
+            <h2 class="title animate-item delay-1">
+                avaliações dos <span>clientes</span>
+            </h2>
+
+            <div class="review-grid">
+
+                <article class="review-card animate-item delay-2">
+                    <div class="stars">★★★★★</div>
+                    <p>Ambiente lindo, atendimento excelente e café maravilhoso.</p>
+                    <h3>Mariana Silva</h3>
+                </article>
+
+                <article class="review-card animate-item delay-3">
+                    <div class="stars">★★★★★</div>
+                    <p>O cappuccino estava perfeito e o espaço é muito aconchegante.</p>
+                    <h3>Lucas Pereira</h3>
+                </article>
+
+                <article class="review-card animate-item delay-4">
+                    <div class="stars">★★★★★</div>
+                    <p>Uma ótima experiência do começo ao fim. Voltarei mais vezes.</p>
+                    <h3>Ana Costa</h3>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- ENDEREÇOS -->
+        <section class="page addresses-container" id="addresses">
+
+            <h2 class="title animate-item delay-1">
+                nosso <span>endereço</span>
+            </h2>
+
+            <div class="address-box animate-item delay-2">
+                <div>
+
+                    <h3 class="animate-item delay-3">
+                        Café Aurora
+                    </h3>
+
+                    <p class="animate-item delay-3">
+                        Rua dos Cafés, 150 — Centro
+                    </p>
+
+                    <p class="animate-item delay-4">
+                        Rio Claro, SP
+                    </p>
+
+                    <p class="animate-item delay-4">
+                        Segunda a sábado, das 08h às 20h
+                    </p>
+
+                    <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer"
+                        class="btn animate-item delay-5">
+                        abrir no mapa
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
